@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Code for: Accuracy of sample average approximation designs computed with deflated trace estimators"
+type: software
+authors:
+  - family-names: Ahamed
+    given-names: Syed Mahir
+repository-code: "https://github.com/Syed-OS/deflated-trace-saa-code"
+license: MIT
+date-released: 2026-12-26
+keywords:
+  - optimal experimental design
+  - Bayesian inverse problems
+  - stochastic trace estimation
+  - deflation
+  - sample average approximation
+  - a posteriori error estimation
+preferred-citation:
+  type: article
+  title: "Accuracy of sample average approximation designs computed with deflated trace estimators"
+  authors:
+    - family-names: Ahamed
+      given-names: Syed Mahir
+  status: submitted
+  year: 2026

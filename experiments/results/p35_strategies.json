@@ -1,0 +1,6021 @@
+{
+  "timestamp_utc": "2026-12-14T08:41:41+00:00",
+  "git_commit": "e285d51ddfda6e9849e2853d395dd73a8c7d32ab",
+  "git_dirty": true,
+  "git_dirty_files": [
+    "experiments/results/p35_strategies.npz"
+  ],
+  "git_tag": "e285d51",
+  "seed": 35,
+  "python": "3.13.18",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "argv": [
+    "p35_strategies.py"
+  ],
+  "summary": {
+    "certified": [
+      {
+        "kappa": 0.1,
+        "s": 10,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 3.7957006333712573,
+        "Dstar_upper": 14.407343298174965,
+        "n_cg": 29,
+        "c_S_over_c_F": 58,
+        "max_ratio_T10": 0.007556675062972292,
+        "max_ratio_cap_T10": 0.007556675062972292,
+        "max_ratio_T50": 0.0015225850109964474,
+        "max_ratio_cap_T50": 0.0015225850109964474,
+        "max_ratio_T3": 0.024657534246575342,
+        "max_ratio_cap_T3": 0.024657534246575342,
+        "min_corr_cost_T10": 7160.0
+      },
+      {
+        "kappa": 0.1,
+        "s": 40,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 4.059942185293034,
+        "Dstar_upper": 16.483130547921974,
+        "n_cg": 38,
+        "c_S_over_c_F": 76,
+        "max_ratio_T10": 0.005587792821835375,
+        "max_ratio_cap_T10": 0.005587792821835375,
+        "max_ratio_T50": 0.0011239355033934206,
+        "max_ratio_cap_T50": 0.0011239355033934206,
+        "max_ratio_T3": 0.018322762508809022,
+        "max_ratio_cap_T3": 0.018322762508809022,
+        "min_corr_cost_T10": 9320.0
+      },
+      {
+        "kappa": 0.1,
+        "s": 160,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 4.314431621795271,
+        "Dstar_upper": 18.614320219146975,
+        "n_cg": 52,
+        "c_S_over_c_F": 104,
+        "max_ratio_T10": 0.0041054792357492495,
+        "max_ratio_cap_T10": 0.0041054792357492495,
+        "max_ratio_T50": 0.0008245330288903688,
+        "max_ratio_cap_T50": 0.0008245330288903688,
+        "max_ratio_T3": 0.013520540821632865,
+        "max_ratio_cap_T3": 0.013520540821632865,
+        "min_corr_cost_T10": 12680.0
+      },
+      {
+        "kappa": 0.01,
+        "s": 10,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 8.666789571802152,
+        "Dstar_upper": 75.11324148189851,
+        "n_cg": 154,
+        "c_S_over_c_F": 308,
+        "max_ratio_T10": 0.0011290079783230467,
+        "max_ratio_cap_T10": 0.0010773282259995212,
+        "max_ratio_T50": 0.00022603537497939088,
+        "max_ratio_cap_T50": 0.00021569285337679145,
+        "max_ratio_T3": 0.0037520415520209526,
+        "max_ratio_cap_T3": 0.0035800946736147025,
+        "min_corr_cost_T10": 167072.0
+      },
+      {
+        "kappa": 0.01,
+        "s": 40,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 9.488053588478666,
+        "Dstar_upper": 90.0231608978429,
+        "n_cg": 269,
+        "c_S_over_c_F": 538,
+        "max_ratio_T10": 0.0006453907081454635,
+        "max_ratio_cap_T10": 0.0006156835113114743,
+        "max_ratio_T50": 0.0001291545014522284,
+        "max_ratio_cap_T50": 0.00012321087541326982,
+        "max_ratio_T3": 0.002147599005366892,
+        "max_ratio_cap_T3": 0.002048681218373484,
+        "min_corr_cost_T10": 302052.0
+      },
+      {
+        "kappa": 0.01,
+        "s": 160,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 10.262764513601352,
+        "Dstar_upper": 105.3243354616352,
+        "n_cg": 467,
+        "c_S_over_c_F": 934,
+        "max_ratio_T10": 0.0003708999195656253,
+        "max_ratio_cap_T10": 0.0003550365884928697,
+        "max_ratio_T50": 7.420519686638729e-05,
+        "max_ratio_cap_T50": 7.103197622796529e-05,
+        "max_ratio_T3": 0.0012351090649740022,
+        "max_ratio_cap_T3": 0.0011822582446092307,
+        "min_corr_cost_T10": 523844.0
+      },
+      {
+        "kappa": 0.001,
+        "s": 10,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 15.536733404824854,
+        "Dstar_upper": 241.3900848926005,
+        "n_cg": 284,
+        "c_S_over_c_F": 568,
+        "max_ratio_T10": 0.0006729544937474305,
+        "max_ratio_cap_T10": 0.0003481667858170778,
+        "max_ratio_T50": 0.00013466701065594655,
+        "max_ratio_cap_T50": 6.967018444329807e-05,
+        "max_ratio_T3": 0.002239489938234708,
+        "max_ratio_cap_T3": 0.0011587694383573285,
+        "min_corr_cost_T10": 1070416.0
+      },
+      {
+        "kappa": 0.001,
+        "s": 40,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 17.348424065068198,
+        "Dstar_upper": 300.9678175414374,
+        "n_cg": 513,
+        "c_S_over_c_F": 1026,
+        "max_ratio_T10": 0.00037253864315062515,
+        "max_ratio_cap_T10": 0.00019043959383043427,
+        "max_ratio_T50": 7.453104786188504e-05,
+        "max_ratio_cap_T50": 3.809893429660985e-05,
+        "max_ratio_T3": 0.0012406632912677835,
+        "max_ratio_cap_T3": 0.0006342637747997136,
+        "min_corr_cost_T10": 1962282.0
+      },
+      {
+        "kappa": 0.001,
+        "s": 160,
+        "tag": "base",
+        "p": 900,
+        "r": 900,
+        "n": 10000,
+        "t": 16.601632294486638,
+        "m": 19.036097844170314,
+        "Dstar_upper": 362.37302113282567,
+        "n_cg": 966,
+        "c_S_over_c_F": 1932,
+        "max_ratio_T10": 0.00019774110692797578,
+        "max_ratio_cap_T10": 0.00010054079778005919,
+        "max_ratio_T50": 3.955479042295473e-05,
+        "max_ratio_cap_T50": 2.0111394781093054e-05,
+        "max_ratio_T3": 0.000658817902497295,
+        "max_ratio_cap_T3": 0.00033497882375535824,
+        "min_corr_cost_T10": 3750732.0
+      },
+      {
+        "kappa": 0.1,
+        "s": 10,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 3.803543299774138,
+        "Dstar_upper": 14.466941633256738,
+        "n_cg": 29,
+        "c_S_over_c_F": 58,
+        "max_ratio_T10": 0.007257089100927295,
+        "max_ratio_cap_T10": 0.007257089100927295,
+        "max_ratio_T50": 0.0014617904225657128,
+        "max_ratio_cap_T50": 0.0014617904225657128,
+        "max_ratio_T3": 0.02369980250164582,
+        "max_ratio_cap_T3": 0.02369980250164582,
+        "min_corr_cost_T10": 7160.0
+      },
+      {
+        "kappa": 0.1,
+        "s": 40,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 4.071808067037296,
+        "Dstar_upper": 16.57962093479,
+        "n_cg": 39,
+        "c_S_over_c_F": 78,
+        "max_ratio_T10": 0.00543204908962881,
+        "max_ratio_cap_T10": 0.00543204908962881,
+        "max_ratio_T50": 0.001092210918063955,
+        "max_ratio_cap_T50": 0.001092210918063955,
+        "max_ratio_T3": 0.017830609212481426,
+        "max_ratio_cap_T3": 0.017830609212481426,
+        "min_corr_cost_T10": 9560.0
+      },
+      {
+        "kappa": 0.1,
+        "s": 160,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 4.332444363606153,
+        "Dstar_upper": 18.77007416374272,
+        "n_cg": 51,
+        "c_S_over_c_F": 102,
+        "max_ratio_T10": 0.00417278417432965,
+        "max_ratio_cap_T10": 0.00417278417432965,
+        "max_ratio_T50": 0.0008379758228457038,
+        "max_ratio_cap_T50": 0.0008379758228457038,
+        "max_ratio_T3": 0.013745704467353952,
+        "max_ratio_cap_T3": 0.013745704467353952,
+        "min_corr_cost_T10": 12440.0
+      },
+      {
+        "kappa": 0.01,
+        "s": 10,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 8.89833490553275,
+        "Dstar_upper": 79.18036409102251,
+        "n_cg": 154,
+        "c_S_over_c_F": 308,
+        "max_ratio_T10": 0.0011351632585491983,
+        "max_ratio_cap_T10": 0.0010677826511654633,
+        "max_ratio_T50": 0.00022726770557468743,
+        "max_ratio_cap_T50": 0.00021377681317248626,
+        "max_ratio_T3": 0.0037724974457048546,
+        "max_ratio_cap_T3": 0.003548610392813666,
+        "min_corr_cost_T10": 176366.0
+      },
+      {
+        "kappa": 0.01,
+        "s": 40,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 9.803611027146655,
+        "Dstar_upper": 96.11078917159148,
+        "n_cg": 259,
+        "c_S_over_c_F": 518,
+        "max_ratio_T10": 0.0006741486240228649,
+        "max_ratio_cap_T10": 0.0006335303186395954,
+        "max_ratio_T50": 0.00013491259139683954,
+        "max_ratio_cap_T50": 0.00012678446960037013,
+        "max_ratio_T3": 0.0022431435164000663,
+        "max_ratio_cap_T3": 0.0021079655473337376,
+        "min_corr_cost_T10": 301256.0
+      },
+      {
+        "kappa": 0.01,
+        "s": 160,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 10.669240728203869,
+        "Dstar_upper": 113.83269771636424,
+        "n_cg": 469,
+        "c_S_over_c_F": 938,
+        "max_ratio_T10": 0.0003717718401484,
+        "max_ratio_cap_T10": 0.00034896694578686444,
+        "max_ratio_T50": 7.438008765268668e-05,
+        "max_ratio_cap_T50": 6.981717188571378e-05,
+        "max_ratio_T3": 0.0012379908992675933,
+        "max_ratio_cap_T3": 0.0011620685886996826,
+        "min_corr_cost_T10": 554246.0
+      },
+      {
+        "kappa": 0.001,
+        "s": 10,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 16.568048577269742,
+        "Dstar_upper": 274.50023365876996,
+        "n_cg": 272,
+        "c_S_over_c_F": 544,
+        "max_ratio_T10": 0.0006535086730332337,
+        "max_ratio_cap_T10": 0.00030168440459230707,
+        "max_ratio_T50": 0.00013077697593759057,
+        "max_ratio_cap_T50": 6.037087842982053e-05,
+        "max_ratio_T3": 0.0021747129069605953,
+        "max_ratio_cap_T3": 0.0010039656643742784,
+        "min_corr_cost_T10": 1063386.0
+      },
+      {
+        "kappa": 0.001,
+        "s": 40,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 18.829740217553827,
+        "Dstar_upper": 354.5591166605641,
+        "n_cg": 506,
+        "c_S_over_c_F": 1012,
+        "max_ratio_T10": 0.00034982227249799787,
+        "max_ratio_cap_T10": 0.00016059985831523612,
+        "max_ratio_T50": 6.998600872927184e-05,
+        "max_ratio_cap_T50": 3.212960368133859e-05,
+        "max_ratio_T3": 0.0011650277293524928,
+        "max_ratio_cap_T3": 0.0005348651872295588,
+        "min_corr_cost_T10": 2067156.0
+      },
+      {
+        "kappa": 0.001,
+        "s": 160,
+        "tag": "check",
+        "p": 900,
+        "r": 900,
+        "n": 2500,
+        "t": 16.601632294486638,
+        "m": 20.96239340175991,
+        "Dstar_upper": 439.4219371301474,
+        "n_cg": 935,
+        "c_S_over_c_F": 1870,
+        "max_ratio_T10": 0.0001884241637793781,
+        "max_ratio_cap_T10": 8.603392221959872e-05,
+        "max_ratio_T50": 3.7691085189085016e-05,
+        "max_ratio_cap_T50": 1.7209548239797846e-05,
+        "max_ratio_T3": 0.0006277768055850855,
+        "max_ratio_cap_T3": 0.0002866454740112881,
+        "min_corr_cost_T10": 3855036.0
+      }
+    ],
+    "actual": [
+      {
+        "kappa": 0.1,
+        "s": 10,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 5.69655264285575,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 1.963787098231478,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0005738985219068127,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 1.9099388737231493e-09,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.3912756538429676,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.25630401191119745,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.25316275728437176,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.10237773683911655,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.06803470487284358,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.07226948092647945,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.034792729193213745,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.04524976118955237,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.027270726090137032,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.009154512508757762,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.011710758783010533,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.011291605678707128,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.0023996277632249985,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0030986247566033853,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0029933033547422383,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.1959479179149639,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.2113761693763081,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.19730512886599172,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.058941724917531246,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.07865928373576025,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.10312893696391257,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.04296377737955481,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.0285518797882105,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.0221079485691007,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.006964845688344212,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.007642371498150169,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.015144776833039941,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.003685029756525182,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.005186534432141343,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.004494614999202895,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 6.9776433520019054e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.5292836148291826e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.6661942936480045e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 2.2009771782904863e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.1823431123048067e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 3.54702933691442e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 1.9281287677586079e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 7.457856554538012e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 8.549250196665525e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 6.002665031701326e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 1.2732925824820995e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 6.730260793119669e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 5.275069270282984e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 1.8189894035458565e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 1.0913936421275139e-11,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          }
+        ],
+        "seconds": 617.1
+      },
+      {
+        "kappa": 0.1,
+        "s": 40,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 7.119793497504361,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 2.7765469691603357,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.03505381283684983,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 4.719731805380434e-08,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.3368271635554265,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.22288136839961226,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.26972704437685024,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.09349845953875047,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.1020367437722598,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.08841590508927766,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.022523194989844342,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.03560505444511364,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.026448712811543373,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.010015523053880315,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.00996424466939061,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.010500541124201845,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.003206668849088601,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.004196951875201194,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0020658410794567317,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.24803076649914146,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.3792566428655846,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.23623204965042532,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.10540109952671628,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.07062467281321005,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.08409921478414617,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.02768620369351993,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.03159146043253713,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.028062837141987984,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.009990448250391637,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.014317175155156292,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.010976545238008839,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.0028117448673583567,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.002986039467941737,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.002854562335414812,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.610715116839856e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 2.0678271539509296e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 2.0056177163496614e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 5.018591764383018e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 9.194991434924304e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 5.0513335736468434e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 3.4433469409123063e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 3.2614480005577207e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 2.4629116524010897e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 1.1004885891452432e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 1.0568328434601426e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 8.094502845779061e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 1.0732037480920553e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 1.2187229003757238e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 2.2919266484677792e-10,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          }
+        ],
+        "seconds": 647.1
+      },
+      {
+        "kappa": 0.1,
+        "s": 160,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 8.838883331696707,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 3.5094989324425114,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.3315281851719192,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 9.348677849629894e-07,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.31973915426533495,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.20327970609650947,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.22583574418968055,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.09948368946243136,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.1221248888723494,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.12143159402330639,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.019621597828518134,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.023699236950051272,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.02506210577848833,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.010550806558967452,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.009495166605120176,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.01003937159657653,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.0020176950329187093,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.003097449731285451,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0019514199520926923,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.34335294817174145,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.39622476510157867,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.3414603350283869,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.05885328116710298,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.08465704831542098,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.06978073196660262,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.01997576641770138,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.05671239119874372,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.021870643462534645,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.010285543510690331,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.007854064095226931,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.013933309872300015,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.002065081424007076,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0026376143341622083,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0034717108883342007,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.2196451280033216e-06,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 2.7633905119728297e-07,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 9.726099960971624e-07,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 4.3438012653496116e-07,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.7216370906680822e-07,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.8489481590222567e-07,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 4.2049578041769564e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 9.054929250851274e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 4.8186848289333284e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 4.973117029294372e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 2.8241629479452968e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 1.6007106751203537e-08,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 3.0231603886932135e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 3.3287506084889174e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 2.2228050511330366e-09,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0,
+            "conv": true
+          }
+        ],
+        "seconds": 609.7
+      },
+      {
+        "kappa": 0.01,
+        "s": 10,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 66.1453371153857,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 51.68212169357139,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 28.68058081883646,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 21.651901195766186,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 5.328147848338631,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.627183410595535,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.028390403387675178,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 7.075994290062226e-06,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 5.966285243630409e-10,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.6118669695697463,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.5103126305566548,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.4926129547093296,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.5489774206871516,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.5492352241417393,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.4885759125518234,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.19359030768828234,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.17077383684045344,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.15808672063576523,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.05487085349341214,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.047571049921316444,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.050865764473201125,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.018131270526282606,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.015416713022204931,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.012655704058488482,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.60259290198519,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.4560784770528699,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.5754955426418746,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.6071878200491483,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.5164891784061183,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.5007203503046185,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.14316391997817846,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.15920874135190388,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.18223722505717888,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.057455813097476494,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.04994825034918904,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.05428155406843871,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.013401390748185804,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.012019256999337813,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.018454136474247207,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.4406888767789496,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.6763437576100841,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.7747834760666592,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.5411247138345061,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.5480159674552851,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.5315351703993656,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.16522475835881778,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.17825532302231295,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.1759623593170545,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.057746044931263896,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.060738754295016406,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.05569336555163318,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.014937072817701846,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.017429818719392642,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.016865763658643118,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.022892209444762557,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.02757643867880688,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.01978173790848814,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.004938508165651001,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.009791746926566702,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.010122782869075309,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.0029248241753521143,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.001476396108046174,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.0017353869807266165,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.000772186122048879,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.00047821666885283776,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.0006663052845397033,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.00018213311159342993,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0002656017204571981,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.00021080359147163108,
+            "conv": true
+          }
+        ],
+        "seconds": 770.1
+      },
+      {
+        "kappa": 0.01,
+        "s": 40,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 81.03123587892333,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 65.97186494981179,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 39.884228073593476,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 30.98552860942982,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 8.838698458404906,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 1.9065962035383563,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.18461287653008185,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 7.104183896444738e-05,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 7.557900971733034e-09,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.4462453250616818,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.550895391315862,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.2460328964807559,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.556851113877201,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.42796696950972546,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.4884894451643049,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.15206153529106814,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.15561921622793307,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.12286610233604733,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.04907314868614776,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.05164008848805679,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.043714391944376985,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.014172485283779679,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.015113793904674822,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.011746474392566597,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.5072576453421789,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.582343953599775,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.4204394547668926,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.4970394697775191,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.40491618956730235,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.44967761007137597,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.15219540907673945,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.14169542773197463,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.12827596117494977,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.04421791668937658,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.04391761489750934,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.05777952957396337,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.012652500756303198,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.014697279961183085,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.01384243564280041,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.3940974130600807,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.6325989951455995,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.3647735304184607,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.45101433025592996,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.5737841188492894,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.5523326676247962,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.12147078175803472,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.12416218003090762,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.13639639426946815,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.045802413867932046,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.04767193247607793,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.041242996867367765,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.014639089147749473,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.013851072029865463,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.013191875574193546,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.12251817020842282,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.23108714158479415,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.1882136135973269,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.05235698052638327,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.03889330372476252,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.04566422323114239,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.018628258490934968,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.014203423777871649,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.013928447022408363,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.003039924094991875,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.005113696421176428,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.006011449331708718,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.0013364040260057664,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0017558880172146019,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0016470997124997666,
+            "conv": true
+          }
+        ],
+        "seconds": 631.4
+      },
+      {
+        "kappa": 0.01,
+        "s": 160,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 96.3256242437219,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 80.56318958309384,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 52.92746687701947,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 42.426659788201505,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 13.042417943583132,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 3.761057354055083,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.9662252716461808,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0010150858688575681,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 1.004646037472412e-07,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.0,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.4612308842060884,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.1706915293325437,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.6549718236037734,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.47160965194962046,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.4833173834813351,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.49513153121006326,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.09394928623441956,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.11368313596722146,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.14703677261240955,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.03891993009892758,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.0436751149554766,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.042248020587067,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.01195303942222381,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.009918427411321318,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.010920514434474171,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.619846595602212,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.3472846169461263,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.4635766540941404,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.39336205634208454,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.37340202438463166,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.443673865411256,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.1326871237015439,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.10680955515999813,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.147508726839078,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.04004414830887981,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.05305755750487151,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.039289403315706295,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.012251044623553753,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.012936030912896967,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.014542374110533274,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 1.1327113327824918,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 1.147498667216496,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 1.1917694955427578,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.35353397713515733,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.3248186418786645,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.38012086849812476,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.1314404959393869,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.12602009270267445,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.10472452470639837,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.057333852693773224,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.04708848770860641,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.046889468390872935,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.013435502265565447,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.010340587028622394,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.01317609030775202,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 0.505517470966879,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 0.5053109225809749,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 0.4155637622116046,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 0.18917006337323983,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 0.18052612084284192,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 0.18754646532215702,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.041877972207657876,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.06013923305727076,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.054172558659047354,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.02051613682669995,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.018691871355258627,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.021940005295618903,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.00593655856573605,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.004230296743116924,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.004740740527267917,
+            "conv": true
+          }
+        ],
+        "seconds": 666.2
+      },
+      {
+        "kappa": 0.001,
+        "s": 10,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 231.40485889922638,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 217.43357944122727,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 195.8290543467392,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 161.718950168819,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 119.08938279499125,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 86.60965221259357,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 60.31189513890968,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 48.3441301307721,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 29.01363832415882,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 1.4534777176559146,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.001048100240950589,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 2.1383493731264025e-07,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 4.500854639929457,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 5.1087734792345145,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 5.082861137625514,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.7031898704080959,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.9294719727713527,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.5779339645469008,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.42781065527196915,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.4212644946492219,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.45267790755679016,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.1706862544433534,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.1674866183384438,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.17001812603666622,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.04500439458388428,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.04367244503373513,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.04661981047502195,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 5.046473528278511,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 5.441408780729034,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 5.520722821540403,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.634261955947295,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.6496232733134093,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.4805455294444982,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.46226685330657347,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.49124451561147,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.46070464966032887,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.16667501552365138,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.15216872745622823,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.1420688627040363,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.04110377018150757,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.05530878030549502,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.04915896670718212,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 4.688820057857811,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.741753605196209,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 4.092155984324563,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.6382765328944515,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.4886882669215993,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.415579651709777,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.5129498861806496,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.47714981587159855,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.45505281915211526,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.16774265651474707,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.15459967062088253,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.16421276937035145,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.047835201814450556,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.05151892578578554,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.04566574043928995,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 5.201626534495517,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.101592516151868,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 4.584192031337807,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.567282499956491,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.5158722918895364,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.6099188211246656,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.4432660542315716,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.44090526485342707,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.4425463403495087,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.14084887058197637,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.17373632161070418,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.15690853704836627,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.04225475995554007,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.045252814572450006,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.045900321087174234,
+            "conv": true
+          }
+        ],
+        "seconds": 568.5
+      },
+      {
+        "kappa": 0.001,
+        "s": 40,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 290.9713713938236,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 276.9786186964848,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 255.08512590240207,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 220.3252328817016,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 175.41096673922584,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 139.3843691557886,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 111.07948299724376,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 97.3012166034423,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 67.19591515994762,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 6.587129967714645,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.025523821199385566,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 5.528554538614117e-06,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 5.466344676688095,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 5.283174324324136,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 4.966122523042941,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.5371384489553748,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.6014288793267042,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.562065053230981,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.529457106413247,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.5139732814513991,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.5162951630027237,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.15118015370171634,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.16485635215576622,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.14104362139005389,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.04250696566305123,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.04946503328574181,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.046244309218309354,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 5.296903186956115,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.614227755184402,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 5.490934841780472,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.5498978740506573,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.6296944881360105,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.5942333773509745,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.5077133521081123,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.5333230882970383,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.49443600999256887,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.15190880260524864,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.14553841085762542,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.13849896715146315,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.05220137098513078,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.04675021667389956,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.04953378969184996,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 4.675546005866636,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 5.368579561298247,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 4.5420033072277874,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.4758673801006807,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.668731544074035,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.5087467622433905,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.4564503361489187,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.46364072671894974,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.4443551137846953,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.1607803269471333,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.15843228709854884,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.16008835939646815,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.04484778748519602,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.0447673892176681,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.051108098383338074,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 4.876524786164737,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.585746440510775,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 5.128626526351582,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.6184399575358839,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.3610862647637987,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.6653867354671092,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.45495846750054625,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.5418800936367916,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.44534049019603117,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.16515771777994814,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.14414673137980571,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.17558545000792947,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.04789391015037836,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.041151487952447496,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.05117996794433566,
+            "conv": true
+          }
+        ],
+        "seconds": 532.8
+      },
+      {
+        "kappa": 0.001,
+        "s": 160,
+        "rows": [
+          {
+            "kind": "comp",
+            "k": 5,
+            "N": 0,
+            "seed": -1,
+            "excess": 351.37931286436833,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 10,
+            "N": 0,
+            "seed": -1,
+            "excess": 338.3570067935416,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 20,
+            "N": 0,
+            "seed": -1,
+            "excess": 316.40278458411194,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 30,
+            "N": 0,
+            "seed": -1,
+            "excess": 281.4641741869218,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 50,
+            "N": 0,
+            "seed": -1,
+            "excess": 235.76161913569194,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 75,
+            "N": 0,
+            "seed": -1,
+            "excess": 198.34406283477438,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 100,
+            "N": 0,
+            "seed": -1,
+            "excess": 168.94917024644928,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 150,
+            "N": 0,
+            "seed": -1,
+            "excess": 153.55552576789887,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 200,
+            "N": 0,
+            "seed": -1,
+            "excess": 115.62315888313242,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 300,
+            "N": 0,
+            "seed": -1,
+            "excess": 20.193756185452003,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 450,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.44481549285956135,
+            "conv": true
+          },
+          {
+            "kind": "comp",
+            "k": 600,
+            "N": 0,
+            "seed": -1,
+            "excess": 0.00027474871603772044,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 0,
+            "excess": 4.724871484449977,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.88110347748443,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 10,
+            "seed": 2,
+            "excess": 4.987752202265256,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.639571947076547,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.5964069254205242,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.8324183740169246,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.46470742681776755,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.5069373435580928,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.4926398151437752,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.17285444268600259,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.1691040632140357,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.149285294350193,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.045052280114759924,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.04911203716073942,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 0,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.04607374728402647,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 0,
+            "excess": 4.933364507794977,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.884251238054276,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 10,
+            "seed": 2,
+            "excess": 5.6029457082622685,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.5659249213003932,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.8383108379002806,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.7172493089310592,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.47198445773938147,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.43555017322069034,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.502811823385855,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.1505925812471105,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.15815926924551604,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.16431133464175218,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.05195313946205715,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.044954720560781425,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 10,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.0507777689890645,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 0,
+            "excess": 5.535598661999757,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.8913986672669125,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 10,
+            "seed": 2,
+            "excess": 4.5895438039333385,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.620220724678802,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.535317552399647,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.5278097072969103,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.40202444190435926,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.5147544935043697,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.47474528838029073,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.1660659589633724,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.14598095067049144,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.13650720414079842,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.047697558633444714,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.044264047990509425,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 30,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.047899389543090365,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 0,
+            "excess": 4.647749688085241,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 1,
+            "excess": 4.791649229624454,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 10,
+            "seed": 2,
+            "excess": 5.015393718815176,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 0,
+            "excess": 1.585678250534329,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 1,
+            "excess": 1.770627072717616,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 30,
+            "seed": 2,
+            "excess": 1.4853544444558793,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 0,
+            "excess": 0.4672534641867969,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 1,
+            "excess": 0.47190125002634886,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 100,
+            "seed": 2,
+            "excess": 0.4449238973156753,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 0,
+            "excess": 0.14861242932056484,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 1,
+            "excess": 0.16182384857165744,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 300,
+            "seed": 2,
+            "excess": 0.15648151073764893,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 0,
+            "excess": 0.04163369195157429,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 1,
+            "excess": 0.044184435882925754,
+            "conv": true
+          },
+          {
+            "kind": "saa",
+            "k": 100,
+            "N": 1000,
+            "seed": 2,
+            "excess": 0.045412402409056085,
+            "conv": true
+          }
+        ],
+        "seconds": 520.5
+      }
+    ],
+    "settings": {
+      "delta": 0.05,
+      "T_saa": [
+        10,
+        50
+      ],
+      "T_warm": 3,
+      "K_comp": [
+        5,
+        10,
+        20,
+        30,
+        50,
+        75,
+        100,
+        150,
+        200,
+        300,
+        450,
+        600
+      ],
+      "K_saa": [
+        0,
+        10,
+        30,
+        100
+      ],
+      "N_saa": [
+        10,
+        30,
+        100,
+        300,
+        1000
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "cg_tol": 1e-06
+    },
+    "gate2": {
+      "certified": [
+        {
+          "kappa": 0.1,
+          "s": 10,
+          "tag": "base",
+          "n_cg": 29,
+          "m": 3.7957006333712573,
+          "max_ratio_T10": 0.007556675062972292,
+          "max_ratio_T50": 0.0015225850109964474,
+          "max_ratio_T3": 0.024657534246575342,
+          "max_ratio_cap_T3": 0.024657534246575342,
+          "min_corr_cost_T10": 7160.0
+        },
+        {
+          "kappa": 0.1,
+          "s": 40,
+          "tag": "base",
+          "n_cg": 38,
+          "m": 4.059942185293034,
+          "max_ratio_T10": 0.005587792821835375,
+          "max_ratio_T50": 0.0011239355033934206,
+          "max_ratio_T3": 0.018322762508809022,
+          "max_ratio_cap_T3": 0.018322762508809022,
+          "min_corr_cost_T10": 9320.0
+        },
+        {
+          "kappa": 0.1,
+          "s": 160,
+          "tag": "base",
+          "n_cg": 52,
+          "m": 4.314431621795271,
+          "max_ratio_T10": 0.0041054792357492495,
+          "max_ratio_T50": 0.0008245330288903688,
+          "max_ratio_T3": 0.013520540821632865,
+          "max_ratio_cap_T3": 0.013520540821632865,
+          "min_corr_cost_T10": 12680.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 10,
+          "tag": "base",
+          "n_cg": 154,
+          "m": 8.666789571802152,
+          "max_ratio_T10": 0.0011290079783230467,
+          "max_ratio_T50": 0.00022603537497939088,
+          "max_ratio_T3": 0.0037520415520209526,
+          "max_ratio_cap_T3": 0.0035800946736147025,
+          "min_corr_cost_T10": 167072.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 40,
+          "tag": "base",
+          "n_cg": 269,
+          "m": 9.488053588478666,
+          "max_ratio_T10": 0.0006453907081454635,
+          "max_ratio_T50": 0.0001291545014522284,
+          "max_ratio_T3": 0.002147599005366892,
+          "max_ratio_cap_T3": 0.002048681218373484,
+          "min_corr_cost_T10": 302052.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 160,
+          "tag": "base",
+          "n_cg": 467,
+          "m": 10.262764513601352,
+          "max_ratio_T10": 0.0003708999195656253,
+          "max_ratio_T50": 7.420519686638729e-05,
+          "max_ratio_T3": 0.0012351090649740022,
+          "max_ratio_cap_T3": 0.0011822582446092307,
+          "min_corr_cost_T10": 523844.0
+        },
+        {
+          "kappa": 0.001,
+          "s": 10,
+          "tag": "base",
+          "n_cg": 284,
+          "m": 15.536733404824854,
+          "max_ratio_T10": 0.0006729544937474305,
+          "max_ratio_T50": 0.00013466701065594655,
+          "max_ratio_T3": 0.002239489938234708,
+          "max_ratio_cap_T3": 0.0011587694383573285,
+          "min_corr_cost_T10": 1070416.0
+        },
+        {
+          "kappa": 0.001,
+          "s": 40,
+          "tag": "base",
+          "n_cg": 513,
+          "m": 17.348424065068198,
+          "max_ratio_T10": 0.00037253864315062515,
+          "max_ratio_T50": 7.453104786188504e-05,
+          "max_ratio_T3": 0.0012406632912677835,
+          "max_ratio_cap_T3": 0.0006342637747997136,
+          "min_corr_cost_T10": 1962282.0
+        },
+        {
+          "kappa": 0.001,
+          "s": 160,
+          "tag": "base",
+          "n_cg": 966,
+          "m": 19.036097844170314,
+          "max_ratio_T10": 0.00019774110692797578,
+          "max_ratio_T50": 3.955479042295473e-05,
+          "max_ratio_T3": 0.000658817902497295,
+          "max_ratio_cap_T3": 0.00033497882375535824,
+          "min_corr_cost_T10": 3750732.0
+        },
+        {
+          "kappa": 0.1,
+          "s": 10,
+          "tag": "check",
+          "n_cg": 29,
+          "m": 3.803543299774138,
+          "max_ratio_T10": 0.007257089100927295,
+          "max_ratio_T50": 0.0014617904225657128,
+          "max_ratio_T3": 0.02369980250164582,
+          "max_ratio_cap_T3": 0.02369980250164582,
+          "min_corr_cost_T10": 7160.0
+        },
+        {
+          "kappa": 0.1,
+          "s": 40,
+          "tag": "check",
+          "n_cg": 39,
+          "m": 4.071808067037296,
+          "max_ratio_T10": 0.00543204908962881,
+          "max_ratio_T50": 0.001092210918063955,
+          "max_ratio_T3": 0.017830609212481426,
+          "max_ratio_cap_T3": 0.017830609212481426,
+          "min_corr_cost_T10": 9560.0
+        },
+        {
+          "kappa": 0.1,
+          "s": 160,
+          "tag": "check",
+          "n_cg": 51,
+          "m": 4.332444363606153,
+          "max_ratio_T10": 0.00417278417432965,
+          "max_ratio_T50": 0.0008379758228457038,
+          "max_ratio_T3": 0.013745704467353952,
+          "max_ratio_cap_T3": 0.013745704467353952,
+          "min_corr_cost_T10": 12440.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 10,
+          "tag": "check",
+          "n_cg": 154,
+          "m": 8.89833490553275,
+          "max_ratio_T10": 0.0011351632585491983,
+          "max_ratio_T50": 0.00022726770557468743,
+          "max_ratio_T3": 0.0037724974457048546,
+          "max_ratio_cap_T3": 0.003548610392813666,
+          "min_corr_cost_T10": 176366.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 40,
+          "tag": "check",
+          "n_cg": 259,
+          "m": 9.803611027146655,
+          "max_ratio_T10": 0.0006741486240228649,
+          "max_ratio_T50": 0.00013491259139683954,
+          "max_ratio_T3": 0.0022431435164000663,
+          "max_ratio_cap_T3": 0.0021079655473337376,
+          "min_corr_cost_T10": 301256.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 160,
+          "tag": "check",
+          "n_cg": 469,
+          "m": 10.669240728203869,
+          "max_ratio_T10": 0.0003717718401484,
+          "max_ratio_T50": 7.438008765268668e-05,
+          "max_ratio_T3": 0.0012379908992675933,
+          "max_ratio_cap_T3": 0.0011620685886996826,
+          "min_corr_cost_T10": 554246.0
+        },
+        {
+          "kappa": 0.001,
+          "s": 10,
+          "tag": "check",
+          "n_cg": 272,
+          "m": 16.568048577269742,
+          "max_ratio_T10": 0.0006535086730332337,
+          "max_ratio_T50": 0.00013077697593759057,
+          "max_ratio_T3": 0.0021747129069605953,
+          "max_ratio_cap_T3": 0.0010039656643742784,
+          "min_corr_cost_T10": 1063386.0
+        },
+        {
+          "kappa": 0.001,
+          "s": 40,
+          "tag": "check",
+          "n_cg": 506,
+          "m": 18.829740217553827,
+          "max_ratio_T10": 0.00034982227249799787,
+          "max_ratio_T50": 6.998600872927184e-05,
+          "max_ratio_T3": 0.0011650277293524928,
+          "max_ratio_cap_T3": 0.0005348651872295588,
+          "min_corr_cost_T10": 2067156.0
+        },
+        {
+          "kappa": 0.001,
+          "s": 160,
+          "tag": "check",
+          "n_cg": 935,
+          "m": 20.96239340175991,
+          "max_ratio_T10": 0.0001884241637793781,
+          "max_ratio_T50": 3.7691085189085016e-05,
+          "max_ratio_T3": 0.0006277768055850855,
+          "max_ratio_cap_T3": 0.0002866454740112881,
+          "min_corr_cost_T10": 3855036.0
+        }
+      ],
+      "actual": [
+        {
+          "kappa": 0.1,
+          "s": 10,
+          "best": {
+            "ratio": 0.06779661016949153,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 0.25630401191119745,
+            "cost_saa": 1770.0,
+            "cost_comp": 120.0
+          },
+          "comp_min_excess": 0.0
+        },
+        {
+          "kappa": 0.1,
+          "s": 40,
+          "best": {
+            "ratio": 0.05194805194805195,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 0.26972704437685024,
+            "cost_saa": 2310.0,
+            "cost_comp": 120.0
+          },
+          "comp_min_excess": 0.0
+        },
+        {
+          "kappa": 0.1,
+          "s": 160,
+          "best": {
+            "ratio": 0.050793650793650794,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 0.22583574418968055,
+            "cost_saa": 3150.0,
+            "cost_comp": 160.0
+          },
+          "comp_min_excess": 0.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 10,
+          "best": {
+            "ratio": 0.036677454153182305,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 1.5103126305566548,
+            "cost_saa": 9270.0,
+            "cost_comp": 340.0
+          },
+          "comp_min_excess": 0.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 40,
+          "best": {
+            "ratio": 0.027210884353741496,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 1.4462453250616818,
+            "cost_saa": 16170.0,
+            "cost_comp": 440.0
+          },
+          "comp_min_excess": 0.0
+        },
+        {
+          "kappa": 0.01,
+          "s": 160,
+          "best": {
+            "ratio": 0.01568627450980392,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 1.4612308842060884,
+            "cost_saa": 28050.0,
+            "cost_comp": 440.0
+          },
+          "comp_min_excess": 0.0
+        },
+        {
+          "kappa": 0.001,
+          "s": 10,
+          "best": {
+            "ratio": 0.07264206209724663,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 5.082861137625514,
+            "cost_saa": 17070.0,
+            "cost_comp": 1240.0
+          },
+          "comp_min_excess": 2.1383493731264025e-07
+        },
+        {
+          "kappa": 0.001,
+          "s": 40,
+          "best": {
+            "ratio": 0.059720869847452125,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 5.283174324324136,
+            "cost_saa": 30810.0,
+            "cost_comp": 1840.0
+          },
+          "comp_min_excess": 5.528554538614117e-06
+        },
+        {
+          "kappa": 0.001,
+          "s": 160,
+          "best": {
+            "ratio": 0.031729608553198826,
+            "k": 0,
+            "N": 10,
+            "T": 3,
+            "excess": 4.88110347748443,
+            "cost_saa": 57990.0,
+            "cost_comp": 1840.0
+          },
+          "comp_min_excess": 0.00027474871603772044
+        }
+      ],
+      "pass_certified": false,
+      "pass_actual": false
+    }
+  }
+}

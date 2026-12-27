@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Large arrays rebuilt by the scripts (the larger study caches about 10 GB here)
+experiments/cache/
+
+.DS_Store

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dtoed"
+version = "0.0.1"
+description = "Deflated stochastic trace optimization for optimal experimental design"
+authors = [{ name = "Syed Mahir Ahamed" }]
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "matplotlib>=3.9", "clarabel>=0.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "cvxpy>=1.5"]
+
+[tool.setuptools]
+packages = ["dtoed"]
+
+[tool.setuptools.package-data]
+dtoed = ["style/*.mplstyle"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

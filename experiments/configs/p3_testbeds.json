@@ -1,0 +1,18 @@
+{
+  "_comment": "Phase 3 testbed definitions, fixed before any method comparison (reporting standard). Changing any value requires a decision-log entry. Base discretization N, dt: D-018. 'check' is the coarser discretization on which every Phase 3 conclusion is repeated; 'study_N' x 'study_dt' is the resolution study of P3.2.",
+  "N": 100,
+  "dt": 0.005,
+  "check": {"N": 50, "dt": 0.01},
+  "sigma": 0.01,
+  "ell": 0.2,
+  "speed": 1.0,
+  "n_sensors_side": 15,
+  "obs_times": [0.25, 0.5, 0.75, 1.0],
+  "rannacher": 2,
+  "robin": true,
+  "kappas": [0.1, 0.01, 0.001],
+  "budgets": [10, 40, 160],
+  "study_N": [50, 70, 100],
+  "study_dt": [0.01, 0.005],
+  "kmax_profiles": 300
+}

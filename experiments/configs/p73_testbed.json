@@ -1,0 +1,17 @@
+{
+  "_comment": "Step 7.3 testbed at scale, fixed with experiments/configs/p73_plan.md before any run. The model is that of P3.2 (configs/p3_testbeds.json, D-018); only N and the sensor grid change. Changing any value requires a decision-log entry.",
+  "N": 316,
+  "dt": 0.005,
+  "sigma": 0.01,
+  "ell": 0.2,
+  "speed": 1.0,
+  "n_sensors_side": 30,
+  "obs_times": [0.25, 0.5, 0.75, 1.0],
+  "rannacher": 2,
+  "robin": true,
+  "kappas": [0.1, 0.01, 0.001],
+  "budgets": [10, 40, 160],
+  "check": {"N": 224, "dt_fine": 0.0025, "k": 100, "oversample": 20, "power": 2},
+  "chunk_sensors": 32,
+  "seed": 7300
+}
